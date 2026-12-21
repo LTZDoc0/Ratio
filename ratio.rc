@@ -1,0 +1,33 @@
+1 ICON "ratio.ico"
+101 BITMAP "info_ratio.bmp"
+102 BITMAP "pickit2_schema1.bmp"
+103 BITMAP "pickit2_schema2.bmp"
+
+1 VERSIONINFO
+FILEVERSION     1,8,0,0
+PRODUCTVERSION  1,8,0,0
+FILEFLAGSMASK   0x3F
+FILEFLAGS       0
+FILEOS          0x40004
+FILETYPE        1
+FILESUBTYPE     0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041004B0"
+        BEGIN
+            VALUE "CompanyName",      "LTZ"
+            VALUE "FileDescription",  "Ratio Development System"
+            VALUE "FileVersion",      "1.8.0.0"
+            VALUE "InternalName",     "Ratio"
+            VALUE "LegalCopyright",   "LTZ - GPL-3.0"
+            VALUE "OriginalFilename", "Ratio.exe"
+            VALUE "ProductName",      "Ratio Development System"
+            VALUE "ProductVersion",   "1.8"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0410, 1200
+    END
+END
